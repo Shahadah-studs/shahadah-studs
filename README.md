@@ -36,3 +36,7 @@ I'm Shahadah_Studios, a UX/UI designer and developer who enjoys building lightwe
 - 🎮 [itch.io](https://shahadah-studios.itch.io)
 - 🌐 [Official website](https://shselite.vercel.app)
 - 💻 [GitHub](https://github.com/Shahadah-studs)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shahadah-studs&style=flat-square&color=333333&label=PROFILE+VISITORS&labelColor=111111" alt="Profile visitors" />
+</p>
