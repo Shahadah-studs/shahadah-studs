@@ -4,11 +4,11 @@
 
 # Assalamu alaikum! 👋 Peace be upon you! 👋
 
-I'm Shahadah_Studios, a UX/UI designer and developer who enjoys building lightweight websites with HTML and CSS. I love cars, code, and making thoughtful designs with vanilla web technologies. Also the developer of **<a href="https://bloxdworldcode.vercel.app">BloxdWorldCode</a>!** Plus, I created the **<a href="https://bloxdworldcode-mods.vercel.app">BloxdWorldCode Workshop!</a>**
+I'm Shahadah_Studios, a UX/UI designer and developer who enjoys building lightweight websites with HTML and CSS. I love cars, code, and making thoughtful designs with vanilla web technologies. Also the developer of **<a href="https://bloxdworldcode.vercel.app">BloxdWorldCode</a>!** Plus, I created **<a href="https://sahihfinder.com">SahihFinder.com</a>**
  
 ## What I'm working on
 
-- 🔭 QuranHTML and BloxdWorldCode
+- 🔭 SahihFinder and BloxdWorldCode
 - 🌱 Learning Python, R, and HTML
 - 😄 Pronouns: He/Him
 - ⚡ Formerly known as `B1oxdg4mer_`
